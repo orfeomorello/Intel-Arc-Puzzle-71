@@ -1,0 +1,26 @@
+{
+  "puzzle20": {
+    "n": 20,
+    "address": "1HsMJxNiV7TLxmoF6uJNkydxPFDog4NQum",
+    "range_start": "80000",
+    "range_end": "fffff",
+    "private_key": "d2c55",
+    "purpose": "correctness: full range scan must recover this key"
+  },
+  "puzzle32": {
+    "n": 32,
+    "address": "1FRoHA9xewq7DjrZ1psWJVeTer8gHRqEvR",
+    "range_start": "80000000",
+    "range_end": "ffffffff",
+    "private_key": "b862a62e",
+    "purpose": "optional larger correctness check"
+  },
+  "puzzle71": {
+    "n": 71,
+    "address": "1PWo3JeB9jrGwfHDNpdGK54CRas7fsVzXU",
+    "range_start": "400000000000000000",
+    "range_end": "7fffffffffffffffff",
+    "private_key": null,
+    "purpose": "live target; do not expect a hit"
+  }
+}

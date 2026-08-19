@@ -1,0 +1,27 @@
+# Local session notes — do not publish
+checkpoint.md
+
+# Preserved local Git metadata from vendored sources — never publish it
+third_party/BitCrack/.git.local/
+
+# Live hunt state and any found keys
+results/*
+!results/.gitkeep
+
+# Build junk
+third_party/BitCrack/**/x64/
+third_party/BitCrack/**/Release/
+third_party/BitCrack/**/Debug/
+third_party/BitCrack/**/*.obj
+third_party/BitCrack/**/*.lib
+third_party/BitCrack/**/*.pdb
+third_party/BitCrack/**/*.tlog
+third_party/BitCrack/**/*.recipe
+third_party/BitCrack/**/*.iobj
+third_party/BitCrack/**/*.ipdb
+third_party/BitCrack/CLKeySearchDevice/bitcrack.cl
+third_party/BitCrack/CLKeySearchDevice/bitcrack_cl.cpp
+tools/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
